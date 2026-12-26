@@ -9,7 +9,6 @@
 #### 项目
 
 - [scope-code](https://github.com/lsu159/scope-code) — 可靠的软件工程 Agent 框架：先分析需求与调用关系，给出证据支撑的最小改动方案，批准后再改、改完再验
-- [the-mother-day](https://github.com/lsu159/the-mother-day) — 给母亲最简单的礼物
 
 ---
 
